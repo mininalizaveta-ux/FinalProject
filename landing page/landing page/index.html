@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepsi | LandingPage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="sec">
+        <header>
+            <a href="#">
+                <img src="logo.png" alt="" class="logo">
+            </a>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">What's new</a></li>
+                <li><a href="#">Newslatter</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+        <div class="content">
+            <div class="textbox">
+              <h2>That's what <br><span>I like </span></h2>
+              <p>Pepsi is a carbonated soft drink manufactured by PepsiCo. Originally created and developed in 1893 by Caleb Bradham and introduced as Brad's Drink, it was renamed as Pepsi-Cola in 1898, and then shortened to Pepsi in 1961.</p>
+              <a href="#">View All Product</a>
+            </div>
+            <div class="imagebox">
+                <img src="pepsi001.png" alt="">
+            </div>
+        </div>
+        <ul class="thumb">
+            <li><img src="pepsi001.png"onclick="imgSlide('img/pepsi001'); changeColor('#0062be')"alt=""></li>
+            <li><img src="pepsi002.png"onclick="imgSlide('img/pepsi001'); changeColor('#0062be')"alt=""></li>
+            <li><img src="pepsi003.png"onclick="imgSlide('img/pepsi001'); changeColor('#0062be')"alt=""></li>
+        </ul>
+        <ul class="sci">
+            <li><a href=""><img src="facebook.png" alt=""></a></li>
+            <li><a href=""><img src="instagram.png" alt=""></a></li>
+            <li><a href=""><img src="twitter.png" alt=""></a></li>
+        </ul>
+    </section>
+    <script type="text/javascript">
+        function imgSlide(anythig){
+            document.querySelector('.pepsi').src = anythig;
+        }
+        function changeColor(color){
+            const sec = document.querySelector('.sec');
+            sec.style.background = color;
+        }
+    </script
+</body>
+</html>
